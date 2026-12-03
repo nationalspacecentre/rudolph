@@ -250,7 +250,7 @@ func TestHandler_OK(t *testing.T) {
 	assert.Equal(t, 200, resp.StatusCode)
 
 	// Ensure that the response matches the configuration returned
-	assert.Equal(t, `{"client_mode":"LOCKDOWN","blocked_path_regex":"","allowed_path_regex":"(^/Applications)","batch_size":37,"enable_bundles":true,"enable_transitive_rules":false,"upload_logs_url":"/aaa","sync_type":"clean"}`, resp.Body)
+	assert.Equal(t, `{"client_mode":"LOCKDOWN","blocked_path_regex":"","allowed_path_regex":"(^/Applications)","batch_size":37,"enable_bundles":true,"enable_transitive_rules":false,"upload_logs_url":"/aaa","sync_type":"CLEAN"}`, resp.Body)
 }
 
 func TestHandler_OK_Refresh_CleanSync(t *testing.T) {
@@ -384,7 +384,7 @@ func TestHandler_OK_Refresh_CleanSync(t *testing.T) {
 	assert.Equal(t, 200, resp.StatusCode)
 
 	// Ensure that the response matches the configuration returned
-	assert.Equal(t, `{"client_mode":"LOCKDOWN","blocked_path_regex":"","allowed_path_regex":"(^/Applications)","batch_size":37,"enable_bundles":true,"enable_transitive_rules":false,"upload_logs_url":"/aaa","sync_type":"clean"}`, resp.Body)
+	assert.Equal(t, `{"client_mode":"LOCKDOWN","blocked_path_regex":"","allowed_path_regex":"(^/Applications)","batch_size":37,"enable_bundles":true,"enable_transitive_rules":false,"upload_logs_url":"/aaa","sync_type":"CLEAN"}`, resp.Body)
 }
 
 func TestHandler_OK_No_Refresh_CleanSync(t *testing.T) {
@@ -472,5 +472,5 @@ func TestHandler_OK_No_Refresh_CleanSync(t *testing.T) {
 	assert.Equal(t, 200, resp.StatusCode)
 
 	// Ensure that the response matches the configuration returned
-	assert.Equal(t, `{"client_mode":"LOCKDOWN","blocked_path_regex":"","allowed_path_regex":"","batch_size":37,"enable_bundles":true,"enable_transitive_rules":false,"upload_logs_url":"/aaa","sync_type":"normal"}`, resp.Body)
+	assert.Equal(t, `{"client_mode":"LOCKDOWN","blocked_path_regex":"","allowed_path_regex":"","batch_size":37,"enable_bundles":true,"enable_transitive_rules":false,"upload_logs_url":"/aaa","sync_type":"NORMAL"}`, resp.Body)
 }

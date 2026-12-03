@@ -35,11 +35,11 @@ func (s *SyncType) UnmarshalText(text []byte) error {
 func (s SyncType) MarshalText() ([]byte, error) {
 	switch s {
 	case SyncTypeNormal:
-		return []byte(SyncTypeNormal), nil
+		return []byte("NORMAL"), nil
 	case SyncTypeClean:
-		return []byte(SyncTypeClean), nil
+		return []byte("CLEAN"), nil
 	case SyncTypeCleanAll:
-		return []byte(SyncTypeCleanAll), nil
+		return []byte("CLEAN_ALL"), nil
 	default:
 		return nil, fmt.Errorf("unknown sync_type %s", s)
 	}

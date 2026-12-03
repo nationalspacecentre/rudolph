@@ -13,9 +13,9 @@ func TestSyncTypeTypes_MarshallText(t *testing.T) {
 		want     []byte
 		wantErr  bool
 	}{
-		{"normal", SyncTypeNormal, []byte("normal"), false},
-		{"clean", SyncTypeClean, []byte("clean"), false},
-		{"clean_all", SyncTypeCleanAll, []byte("clean_all"), false},
+		{"normal", SyncTypeNormal, []byte("NORMAL"), false},
+		{"clean", SyncTypeClean, []byte("CLEAN"), false},
+		{"clean_all", SyncTypeCleanAll, []byte("CLEAN_ALL"), false},
 		{"MISSPELLED", SyncType(""), nil, true},
 	}
 
